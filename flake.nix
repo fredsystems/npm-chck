@@ -62,7 +62,6 @@
           src = ./.;
 
           check_javascript = true;
-          check_python = false;
 
           extraExcludes = [
             "secrets.yaml"
@@ -93,7 +92,6 @@
             buildInputs =
               enabledPackages
               ++ (with pkgs; [
-                nodejs
                 typescript
               ]);
 
