@@ -12,6 +12,7 @@
   "rangeStrategy": "bump",
   "schedule": ["every weekend"],
   "updateNotScheduled": false,
+  "gitIgnoredAuthors": ["noreply@github.com"],
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": ["every weekend"]
