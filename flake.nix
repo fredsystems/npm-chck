@@ -37,7 +37,7 @@
 
             src = ./.;
 
-            npmDepsHash = "sha256-TgwybA1G+6l+PBbiIuv68pvcIPYvKdyU8JQN34HUqKo=";
+            npmDepsHash = "sha256-KNXHsu+7jAM5mDVCTPdVSd4cVKkkySSPmqwo4prk3dY=";
 
             # No build step needed for this package
             npmBuildScript = "prepare";
